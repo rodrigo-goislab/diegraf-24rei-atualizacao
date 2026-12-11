@@ -1,11 +1,11 @@
 {
-  "assinatura": "16d6fce103c80556c6296e76a1d3b9dd9cd186025753f2fe54af8878dbf1481eb96d6e0149a98441a1fa42edafe709c687d1bfaacd744a85bc6b0acc266b2e08",
+  "assinatura": "32d96b2c747a9abfe7245cae08390d5990bee826434fe980d7ac9021630b3925a0c42cbde9dbd2cdce4dd16c27faa22bcdd2c9f1170a36fc8d1a2f6fd0571e04",
   "data": "2026-12-10",
   "esquema": 1,
-  "instalador_url": "https://github.com/rodrigo-goislab/diegraf-24rei-atualizacao/releases/download/v1.1.17/DIEGRAF_STUDIO_24REI_Setup.exe",
-  "notas": "DIEGRAF STUDIO 24 REI: instala ao lado do DIEGRAF oficial; ícones com a coroa; Orçamento Rápido mais rápido (memória do que já calculou e cálculo em vários núcleos); gramatura no cadastro de papéis.",
+  "instalador_url": "https://github.com/rodrigo-goislab/diegraf-24rei-atualizacao/releases/download/v1.0.0/DIEGRAF_STUDIO_24REI_Setup.exe",
+  "notas": "DIEGRAF STUDIO 24 REI 1.0.0: instala ao lado do DIEGRAF oficial; ícones próprios com a coroa da 24 rei (Montagem Rápida e Orçamento Rápido com atalho próprio); janela principal encolhe na altura; Orçamento Rápido mais rápido; gramatura no cadastro de papéis.",
   "produto": "DIEGRAF-24REI",
-  "sha256": "dd0e28775fd4616035b57c9095e6a05073211936955c6342ca970f5e0a689abc",
-  "tamanho": 274436884,
-  "versao": "1.1.17"
+  "sha256": "4f3fa09699e2c31affa473e083b3870b3dad67d8fac5782907502af81e4c4b65",
+  "tamanho": 274414172,
+  "versao": "1.0.0"
 }
